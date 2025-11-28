@@ -1,0 +1,153 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< org.example:gatling >-------------------------
+[INFO] Building gatling 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ gatling ---
+[INFO] Deleting C:\Desenv\Projects\gatling\target
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.338 s
+[INFO] Finished at: 2025-11-27T19:13:23-03:00
+[INFO] ------------------------------------------------------------------------
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< org.example:gatling >-------------------------
+[INFO] Building gatling 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ gatling ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] skip non existing resourceDirectory C:\Desenv\Projects\gatling\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ gatling ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ gatling ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ gatling ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ gatling ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ gatling ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] Building jar: C:\Desenv\Projects\gatling\target\gatling-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.295 s
+[INFO] Finished at: 2025-11-27T19:13:27-03:00
+[INFO] ------------------------------------------------------------------------
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< org.example:gatling >-------------------------
+[INFO] Building gatling 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> gatling:4.3.7:test (default-cli) > test-compile @ gatling >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ gatling ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] skip non existing resourceDirectory C:\Desenv\Projects\gatling\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ gatling ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ gatling ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ gatling ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< gatling:4.3.7:test (default-cli) < test-compile @ gatling <<<
+[INFO] 
+[INFO] 
+[INFO] --- gatling:4.3.7:test (default-cli) @ gatling ---
+19:13:33.062 [main][ERROR][Gatling.scala:92] i.g.a.Gatling$ - Run crashed
+java.lang.ClassNotFoundException: computerdatabase.TestBackendCreditosSimulation
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:423)
+	at java.base/java.lang.Class.forName(Class.java:414)
+	at io.gatling.app.Selection$Selector.$anonfun$singleSimulationFromConfig$2(Selection.scala:73)
+	at scala.util.Try$.apply(Try.scala:210)
+	at io.gatling.app.Selection$Selector.findUserDefinedSimulationInClassloader$1(Selection.scala:73)
+	... 18 common frames omitted
+Wrapped by: java.lang.IllegalArgumentException: User defined Simulation class computerdatabase.TestBackendCreditosSimulation could not be loaded
+	at io.gatling.app.Selection$Selector.findUserDefinedSimulationInClassloader$1(Selection.scala:84)
+	at io.gatling.app.Selection$Selector.$anonfun$singleSimulationFromConfig$4(Selection.scala:88)
+	at scala.Option.orElse(Option.scala:477)
+	at io.gatling.app.Selection$Selector.$anonfun$singleSimulationFromConfig$3(Selection.scala:88)
+	at scala.Option.flatMap(Option.scala:283)
+	at io.gatling.app.Selection$Selector.singleSimulationFromConfig(Selection.scala:87)
+	at io.gatling.app.Selection$Selector.$anonfun$selection$1(Selection.scala:50)
+	at scala.Option.getOrElse(Option.scala:201)
+	at io.gatling.app.Selection$Selector.selection(Selection.scala:42)
+	at io.gatling.app.Selection$.apply(Selection.scala:35)
+	at io.gatling.app.Runner.run(Runner.scala:53)
+	at io.gatling.app.Gatling$.start(Gatling.scala:89)
+	at io.gatling.app.Gatling$.fromArgs(Gatling.scala:51)
+	at io.gatling.app.Gatling$.main(Gatling.scala:39)
+	at io.gatling.app.Gatling.main(Gatling.scala)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.gatling.plugin.util.ForkMain.runMain(ForkMain.java:67)
+	at io.gatling.plugin.util.ForkMain.main(ForkMain.java:35)
+java.lang.reflect.InvocationTargetException
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:118)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.gatling.plugin.util.ForkMain.runMain(ForkMain.java:67)
+	at io.gatling.plugin.util.ForkMain.main(ForkMain.java:35)
+Caused by: java.lang.IllegalArgumentException: User defined Simulation class computerdatabase.TestBackendCreditosSimulation could not be loaded
+	at io.gatling.app.Selection$Selector.findUserDefinedSimulationInClassloader$1(Selection.scala:84)
+	at io.gatling.app.Selection$Selector.$anonfun$singleSimulationFromConfig$4(Selection.scala:88)
+	at scala.Option.orElse(Option.scala:477)
+	at io.gatling.app.Selection$Selector.$anonfun$singleSimulationFromConfig$3(Selection.scala:88)
+	at scala.Option.flatMap(Option.scala:283)
+	at io.gatling.app.Selection$Selector.singleSimulationFromConfig(Selection.scala:87)
+	at io.gatling.app.Selection$Selector.$anonfun$selection$1(Selection.scala:50)
+	at scala.Option.getOrElse(Option.scala:201)
+	at io.gatling.app.Selection$Selector.selection(Selection.scala:42)
+	at io.gatling.app.Selection$.apply(Selection.scala:35)
+	at io.gatling.app.Runner.run(Runner.scala:53)
+	at io.gatling.app.Gatling$.start(Gatling.scala:89)
+	at io.gatling.app.Gatling$.fromArgs(Gatling.scala:51)
+	at io.gatling.app.Gatling$.main(Gatling.scala:39)
+	at io.gatling.app.Gatling.main(Gatling.scala)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	... 3 more
+Caused by: java.lang.ClassNotFoundException: computerdatabase.TestBackendCreditosSimulation
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:423)
+	at java.base/java.lang.Class.forName(Class.java:414)
+	at io.gatling.app.Selection$Selector.$anonfun$singleSimulationFromConfig$2(Selection.scala:73)
+	at scala.util.Try$.apply(Try.scala:210)
+	at io.gatling.app.Selection$Selector.findUserDefinedSimulationInClassloader$1(Selection.scala:73)
+	... 18 more
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.239 s
+[INFO] Finished at: 2025-11-27T19:13:33-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal io.gatling:gatling-maven-plugin:4.3.7:test (default-cli) on project gatling: Gatling failed.: ForkException -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

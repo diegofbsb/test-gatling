@@ -1,0 +1,10 @@
+{
+  "simulation": "TestBackendTurboSimulation",
+  "simulationId": "testbackendturbosimulation-20251128000634568",
+  "start": 1764288396075,
+  "description": "",
+  "scenarios": ["Créditos", "Extratos", "Débitos", "Concorrência Crédito", "Cliente 404", "Concorrência Débito"],
+  "assertions": [
+
+  ]
+}

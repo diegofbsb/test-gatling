@@ -1,0 +1,99 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< org.example:gatling >-------------------------
+[INFO] Building gatling 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ gatling ---
+[INFO] Deleting C:\Desenv\Projects\gatling\target
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.299 s
+[INFO] Finished at: 2025-11-27T21:00:11-03:00
+[INFO] ------------------------------------------------------------------------
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< org.example:gatling >-------------------------
+[INFO] Building gatling 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ gatling ---
+[INFO] skip non existing resourceDirectory C:\Desenv\Projects\gatling\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ gatling ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ gatling ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ gatling ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- scala:4.8.1:add-source (scala-test-compile) @ gatling ---
+[INFO] Add Source directory: C:\Desenv\Projects\gatling\src\main\scala
+[INFO] Add Test Source directory: C:\Desenv\Projects\gatling\src\gatling\scala
+[INFO] 
+[INFO] --- scala:4.8.1:testCompile (scala-test-compile) @ gatling ---
+[WARNING] Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+[INFO] Compiler bridge file: C:\Users\re048323\.sbt\1.0\zinc\org.scala-sbt\org.scala-sbt-compiler-bridge_2.13-1.8.0-bin_2.13.10__61.0-1.8.0_20221110T195421.jar
+[INFO] compiling 2 Scala sources to C:\Desenv\Projects\gatling\target\test-classes ...
+[INFO] done compiling
+[INFO] compile in 5,8 s
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ gatling ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit.JUnit3Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestBackendCreditosSimulation
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in TestBackendCreditosSimulation
+[INFO] Running TestBackendTurboSimulation
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in TestBackendTurboSimulation
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] >>> gatling:4.3.7:test (gatling) > test-compile @ gatling >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ gatling ---
+[INFO] skip non existing resourceDirectory C:\Desenv\Projects\gatling\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ gatling ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ gatling ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ gatling ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- scala:4.8.1:add-source (scala-test-compile) @ gatling ---
+[INFO] 
+[INFO] --- scala:4.8.1:testCompile (scala-test-compile) @ gatling ---
+[INFO] Compiler bridge file: C:\Users\re048323\.sbt\1.0\zinc\org.scala-sbt\org.scala-sbt-compiler-bridge_2.13-1.8.0-bin_2.13.10__61.0-1.8.0_20221110T195421.jar
+[INFO] compile in 0,1 s
+[INFO] 
+[INFO] <<< gatling:4.3.7:test (gatling) < test-compile @ gatling <<<
+[INFO] 
+[INFO] 
+[INFO] --- gatling:4.3.7:test (gatling) @ gatling ---
+[ERROR] More than 1 simulation to run. Either specify one with -Dgatling.simulationClass=<className>, or enable runMultipleSimulations in your pom.xml
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.846 s
+[INFO] Finished at: 2025-11-27T21:00:21-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal io.gatling:gatling-maven-plugin:4.3.7:test (gatling) on project gatling: More than 1 simulation to run. Either specify one with -Dgatling.simulationClass=<className>, or enable runMultipleSimulations in your pom.xml -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

@@ -1,0 +1,63 @@
+{
+  "simulation": "TestBackendCreditosSimulation",
+  "simulationId": "testbackendcreditossimulation-20251127234243102",
+  "start": 1764286964665,
+  "description": "",
+  "scenarios": ["Debitos", "Extratos", "Creditos"],
+  "assertions": [
+{
+  "path": "Global",
+  "target": "mean of response time",
+  "condition": "is less than",
+  "expectedValues": [500.0],
+  "result": false,
+  "message": "Global: mean of response time is less than 500.0",
+  "actualValue": [963.0]
+},
+{
+  "path": "Global",
+  "target": "99th percentile of response time",
+  "condition": "is less than",
+  "expectedValues": [1000.0],
+  "result": false,
+  "message": "Global: 99th percentile of response time is less than 1000.0",
+  "actualValue": [4273.0]
+},
+{
+  "path": "Global",
+  "target": "percentage of successful events",
+  "condition": "is greater than",
+  "expectedValues": [99.0],
+  "result": true,
+  "message": "Global: percentage of successful events is greater than 99.0",
+  "actualValue": [100.0]
+},
+{
+  "path": "debito",
+  "target": "mean of response time",
+  "condition": "is less than",
+  "expectedValues": [600.0],
+  "result": false,
+  "message": "debito: mean of response time is less than 600.0",
+  "actualValue": [969.0]
+},
+{
+  "path": "credito",
+  "target": "mean of response time",
+  "condition": "is less than",
+  "expectedValues": [600.0],
+  "result": false,
+  "message": "credito: mean of response time is less than 600.0",
+  "actualValue": [966.0]
+},
+{
+  "path": "extrato",
+  "target": "mean of response time",
+  "condition": "is less than",
+  "expectedValues": [400.0],
+  "result": false,
+  "message": "extrato: mean of response time is less than 400.0",
+  "actualValue": [922.0]
+}
+  ]
+}
